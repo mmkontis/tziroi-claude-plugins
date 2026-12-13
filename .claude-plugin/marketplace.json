@@ -1,0 +1,8 @@
+{
+  "name": "tziroi-gr",
+  "metadata": {"description": "Tools for Greek company research and public GEMI filings."},
+  "owner": {"name": "Humanlike AI", "email": "info@tziroi.gr"},
+  "plugins": [
+    {"name": "tziroi", "source": "./plugins/tziroi", "description": "Research Greek companies, reviewed accounts and GEMI filings."}
+  ]
+}
