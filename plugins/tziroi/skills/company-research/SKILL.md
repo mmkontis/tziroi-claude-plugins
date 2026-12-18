@@ -13,4 +13,6 @@ Use only the relevant company identifier or name. Never include full conversatio
 4. Use `rank_companies` only for the partial 2025 Tziroi sample above €10 million. State the sample limit explicitly. Never infer a national rank.
 5. For further pages, use the returned `nextOffset` only when needed. Stop on quota errors and explain the delay. Flag stale records with their check date.
 
+6. When the service requires sign-in, let the user connect through the host’s account-linking screen or show the exact https://tziroi.gr/api/mcp/authorize?connect= link returned by the tool. Never request, read or submit email codes, credentials or email addresses in chat. Resume the requested lookup after the host confirms the connection.
+
 Answer in the user's language. Preserve registered names. Cite the official company record, Tziroi.gr and [GEMI Open Data](https://opendata.businessportal.gr/) from the Central GEMI Service, Union of Hellenic Chambers, under [ODC-BY-1.0](https://opendata.businessportal.gr/license/).

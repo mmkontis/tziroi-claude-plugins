@@ -1,8 +1,8 @@
 {
   "name": "tziroi",
   "displayName": "Tziroi.gr",
-  "version": "0.1.2",
-  "description": "Check Greek company identities, reviewed annual turnover and net profit against public GEMI filings. Includes a 2025 ranking of reviewed accounts above €10 million.",
+  "version": "0.2.1",
+  "description": "Check Greek company identities, turnover and profit against public GEMI filings. Try five distinct lookups per day, then sign in for free by email.",
   "author": {"name": "Humanlike AI", "email": "info@tziroi.gr", "url": "https://humanlike.co"},
   "privacyPolicyUrl": "https://tziroi.gr/plugin/privacy?lang=en",
   "documentationUrl": "https://tziroi.gr/plugin/support?lang=en",

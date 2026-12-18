@@ -21,7 +21,7 @@ The ranking covers reviewed standalone turnover above €10 million in 2025. Som
 
 ## Data and access
 
-The plugin connects to the public, read-only [Tziroi.gr](https://tziroi.gr) service operated by Humanlike AI. It requires no sign-in or local scripts. Only use public business identifiers in searches.
+The plugin connects to the read-only [Tziroi.gr](https://tziroi.gr) service operated by Humanlike AI. Try five distinct lookups per day. The allowance resets at midnight in Athens. For more, use the free sign-in link returned by the connector. Enter your email and code only on tziroi.gr. Use only public business identifiers in searches.
 
 The skill sends lookup fields to Tziroi.gr. Tziroi may query GEMI to refresh records. Cloudflare hosts the service. Public records can include personal names and addresses. Tziroi retains registry records, filings, search digests and result identifiers for reuse. The operational history covers 30 days. See the privacy policy for details and deletion requests.
 
